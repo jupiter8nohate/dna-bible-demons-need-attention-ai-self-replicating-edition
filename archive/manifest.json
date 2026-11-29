@@ -1513,6 +1513,15 @@
       "previous_sha256": "b1e15b5c8c2ee3e66e649d651c0889d489cafc13681eed641831a6c5cac4f62a",
       "source_generated_at": "2026-11-28T20:58:30.288007Z",
       "article_count": 5
+    },
+    {
+      "captured_at": "2026-11-29T02:17:50.399802Z",
+      "path": "snapshots/20261129T021750Z-073318a6f90c.json",
+      "sha256": "a2b7901b7e660740e8836b75a5ca7a2f90be2cc794fb5f0bad6af84eff278ba4",
+      "content_fingerprint": "36746bb3a21b3e09f3577ae70a4ea979d3a4b54dbfebfbd168149998c2de95f7",
+      "previous_sha256": "3618139f0e7aa474b9990c55cc4df3322b335b34488c42e26c3f1a64fa4f5cd4",
+      "source_generated_at": "2026-11-29T02:09:50.763645Z",
+      "article_count": 4
     }
   ]
 }

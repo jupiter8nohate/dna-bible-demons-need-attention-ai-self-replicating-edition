@@ -1522,6 +1522,15 @@
       "previous_sha256": "3618139f0e7aa474b9990c55cc4df3322b335b34488c42e26c3f1a64fa4f5cd4",
       "source_generated_at": "2026-11-29T02:09:50.763645Z",
       "article_count": 4
+    },
+    {
+      "captured_at": "2026-11-29T10:39:11.942589Z",
+      "path": "snapshots/20261129T103911Z-9964fec6ebfe.json",
+      "sha256": "3279da2761902ae463e3094f86fd501b1c4599d7b22e5f60183270b486b020d3",
+      "content_fingerprint": "cefa337c3432c5733ee598fa79e8b0a9c211bd9c05ebb7f3619ccd7e5981df5c",
+      "previous_sha256": "a2b7901b7e660740e8836b75a5ca7a2f90be2cc794fb5f0bad6af84eff278ba4",
+      "source_generated_at": "2026-11-29T10:30:43.238557Z",
+      "article_count": 3
     }
   ]
 }

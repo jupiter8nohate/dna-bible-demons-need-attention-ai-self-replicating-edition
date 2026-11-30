@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-11-30T11:52:41.105349Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000147",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "elections_information"
+  ],
+  "snapshot_path": "snapshots/20261130T115241Z-889ab226dd16.json",
+  "snapshot_sha256": "75efc283d3b05bd38c27c4ff911fa51db9c6a2aa83fbdce9debe9fed2a87ae30",
+  "source_key": "33e5f23ea74e74a0be7cd4dfbb73d85f817dfb7fc62daab39757d2265bbb8e87",
+  "source_seen_at": "2026-11-30T08:00:33Z",
+  "source_title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+  "source_url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+}

@@ -1540,6 +1540,15 @@
       "previous_sha256": "3279da2761902ae463e3094f86fd501b1c4599d7b22e5f60183270b486b020d3",
       "source_generated_at": "2026-11-29T19:20:20.227617Z",
       "article_count": 2
+    },
+    {
+      "captured_at": "2026-11-30T11:52:41.032936Z",
+      "path": "snapshots/20261130T115241Z-889ab226dd16.json",
+      "sha256": "75efc283d3b05bd38c27c4ff911fa51db9c6a2aa83fbdce9debe9fed2a87ae30",
+      "content_fingerprint": "854fa9565b3a7e5397d6500f3e8d8e5d38ee5306ed9292ffa87191ed46e1b69a",
+      "previous_sha256": "2ad3fad2888546b6d231cd64fce8cfb012126769dbfdda56cc69f99b34044561",
+      "source_generated_at": "2026-11-30T11:43:12.767309Z",
+      "article_count": 3
     }
   ]
 }

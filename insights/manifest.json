@@ -875,6 +875,12 @@
       "previous_sha256": "11618eb1e5a22fd0b34cb455d271b779236f8a30c692ea4e909c89a95160278d",
       "sha256": "3d665b8a4ebd86befd9e66b41d8f4a70c739693a6612b57e4d541f6716f55c54",
       "source_key": "5adc0c56c106a4f5f4e6ff44688861a4d759489c5c8e64bee0260532cebae592"
+    },
+    {
+      "path": "events/insight-000147.json",
+      "previous_sha256": "3d665b8a4ebd86befd9e66b41d8f4a70c739693a6612b57e4d541f6716f55c54",
+      "sha256": "bb640d2b89fa12a843cd82ed64554230cea6c35c64e1b4c8944fbdf96a364f7e",
+      "source_key": "33e5f23ea74e74a0be7cd4dfbb73d85f817dfb7fc62daab39757d2265bbb8e87"
     }
   ],
   "schema_version": "dna.insight-queue.v1"

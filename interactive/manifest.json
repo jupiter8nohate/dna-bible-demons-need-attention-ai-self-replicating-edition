@@ -1350,6 +1350,13 @@
       "previous_sha256": "00fa062f5e657d63a8a1a0eaa7d1ba3931b887fcab84e1eb299d10c53f3977b4",
       "sha256": "b8a81ffe3b03b22b1dfc6610f10bb8408e27cf0ec63f0165b3b5923a3e177e55",
       "world_lens": "CLOCK_WITHOUT_MIDNIGHT"
+    },
+    {
+      "chapter": 194,
+      "path": "stories/story-000194.json",
+      "previous_sha256": "b8a81ffe3b03b22b1dfc6610f10bb8408e27cf0ec63f0165b3b5923a3e177e55",
+      "sha256": "8562c45d36f85edfed115982874171ea23f943520c0bc0cdc7d4989017a4086e",
+      "world_lens": "MIRROR_OF_CONSENT"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

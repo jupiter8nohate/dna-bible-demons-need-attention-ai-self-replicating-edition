@@ -911,6 +911,36 @@
       "previous_sha256": "3c9ea5e38bd7833ec5165e463f94d28476d385719dcd075c6bbd7867ceea6a60",
       "sha256": "0863eef91f6d754f347e352fba0bf945b46593c4aac5e3cabf7db85025615cae",
       "source_key": "c9140ea065c2ad0ab40a463823135bbbc38541431d41f261ca86c1baab7649fb"
+    },
+    {
+      "path": "events/insight-000153.json",
+      "previous_sha256": "0863eef91f6d754f347e352fba0bf945b46593c4aac5e3cabf7db85025615cae",
+      "sha256": "15d155c08c01ac346809f9c28ac6733eea5ca5696a4752d8352ba742b6c2133f",
+      "source_key": "0c3d488698036a3dddc4e439ad2d7e52b9cc6c9e0d3be325eb09dc7778757a09"
+    },
+    {
+      "path": "events/insight-000154.json",
+      "previous_sha256": "15d155c08c01ac346809f9c28ac6733eea5ca5696a4752d8352ba742b6c2133f",
+      "sha256": "cad2656b38cb221b6d031f6dca5f71c089fa4e5f7dbba6e03fd1f7e02807bbbd",
+      "source_key": "0ca25331429cb07329c1283d8d3e85fe42525b59110d53a7d421fec4df793fcc"
+    },
+    {
+      "path": "events/insight-000155.json",
+      "previous_sha256": "cad2656b38cb221b6d031f6dca5f71c089fa4e5f7dbba6e03fd1f7e02807bbbd",
+      "sha256": "c9c88d5440961828f85a75b54c35ed7c43f15b9ded7768e9c6943e5f8b7b9831",
+      "source_key": "5613d4248e03d6c208af00b3380da65820ae982306f752b342cccd5f5c62af4f"
+    },
+    {
+      "path": "events/insight-000156.json",
+      "previous_sha256": "c9c88d5440961828f85a75b54c35ed7c43f15b9ded7768e9c6943e5f8b7b9831",
+      "sha256": "2c98229158e3d4a2709f448b0ac526dec9c62c5a08173d0936a0b3adaba15347",
+      "source_key": "99b996f9bbeba2e3b78ccfb7afb6d5cdfc4029415adc61826da22edb0729fd41"
+    },
+    {
+      "path": "events/insight-000157.json",
+      "previous_sha256": "2c98229158e3d4a2709f448b0ac526dec9c62c5a08173d0936a0b3adaba15347",
+      "sha256": "e0a68dbaeb8b13eb4685d261b76ed936959bb250b77916426d9fe66d2eb50542",
+      "source_key": "9be2a7daeabd2651047e8100ab62d2a1108faa11ae9d66d7c907af6bc073eb75"
     }
   ],
   "schema_version": "dna.insight-queue.v1"

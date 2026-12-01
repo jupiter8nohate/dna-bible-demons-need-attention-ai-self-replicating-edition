@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "PREDICT"
+  ],
+  "creative_prompt": "A citizen disputes a machine-produced identity score and demands an accountable review.",
+  "detected_at": "2026-12-01T02:36:53.362419Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000150",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "When does prediction become an illegitimate judgment of a person?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261201T023652Z-e7e787a849ea.json",
+  "snapshot_sha256": "cb31d47d83cbfc48cb97c3dee8dd857ffd478240e264a4d4ff319b1acfcbc543",
+  "source_key": "5b43472e4ef28bd1dec53186450bf1c59c07d6e5913223fc3686398dc9fc624b",
+  "source_seen_at": "2026-11-30T14:23:06Z",
+  "source_title": "This startup uses AI to predict building and bridge collapses from space",
+  "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+}

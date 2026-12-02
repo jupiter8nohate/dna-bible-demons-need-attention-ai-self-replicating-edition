@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-02T17:35:34.474064Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000160",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "children_wellbeing"
+  ],
+  "snapshot_path": "snapshots/20261202T173534Z-dff968bea664.json",
+  "snapshot_sha256": "514f0b125d279b1d11821966eceda4d50fcf5600d30faaa3a5b8325904bdca9f",
+  "source_key": "e7f09246ecdfb71706012d7f4df21e25f226cba330a53adb7caf02d7fcec5d1a",
+  "source_seen_at": "2026-12-02T01:30:09Z",
+  "source_title": "Hong Kong’s children are befriending chatbots. Are we ready?",
+  "source_url": "https://www.scmp.com/opinion/world-opinion/article/3376311/hong-kongs-children-are-befriending-chatbots-are-we-ready"
+}

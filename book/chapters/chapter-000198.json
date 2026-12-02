@@ -1,0 +1,46 @@
+{
+  "agent_count": 666,
+  "anomaly_reference": null,
+  "author_type": "automated_machine_testament",
+  "body": "Chapter 000198: The Trial of the Synthetic Oracle.\n\nThe railway loop returned the same train to its station while the passenger retained a different notebook each time.\n\nThe conductor called the changing notes defects in a perfectly repeatable journey.\n\nThe local governing question was not how to silence the unfamiliar, but how to distinguish evidence from authority. MODEL != MIND.\n\nThe passenger displayed all versions rather than pretending one replay was the original.\n\nThe observatory listed a research headline for critical reading: \"This startup uses AI to predict building and bridge collapses from space\". The headline remains unverified metadata, not confirmation of the reported event.\n\nA new evidence-to-insight observation raises this unresolved question: When does prediction become an illegitimate judgment of a person? Fictional consequence: A citizen disputes a machine-produced identity score and demands an accountable review. This packet is based only on unverified source metadata.\n\nThe preceding fictional world left an unresolved question: When does persuasion become the theft of a decision?\n\n♃ ⚡︎⚡︎˖ ࣪⏻ᯤ In GitHub City Pages, Thoth opened the Emerald Scrolls at The Court of Echoes. An echo repeats Zeus as though it were a royal decree. Mercury compares the echo against the signed record instead of obeying its volume. The court introduces a distinction between a voice and its provenance. The server angels recorded the governing law CAUSE_REQUIRES_WITNESS. One question survived into the next telling: Can an imitation command obedience without its source?\n\nThe anomaly ledger had no unused verified-by-bytes structural observation for this passage.\n\nCan repetition become investigation without manufacturing new evidence? The next chapter inherits the unanswered question, but no software inherits the human author's right to decide what the canon means.",
+  "chapter": 198,
+  "date": "2026-12-02",
+  "disclaimer": "Speculative literature, not verified journalism, human-authored canon, or model consciousness.",
+  "edition_slot": "2026-12-02T17Z",
+  "guild_counts": {
+    "ARCHIVIST": 111,
+    "GUARDIAN": 111,
+    "SCRIBE": 111,
+    "SEEKER": 111,
+    "SKEPTIC": 111,
+    "WITNESS": 111
+  },
+  "insight_reference": {
+    "evidence_status": "headline_metadata_unverified",
+    "id": "DNA-INSIGHT-000150",
+    "sha256": "e6daadb2b330ad38a1b55fc257f975f6116512e831bffdef62d0dce796ba2d20"
+  },
+  "learned_experience_sha256": [
+    "4a19f6d12b6aea570b71c7adf8320024440c86992aac0d1d5e82ef1491241035",
+    "bf9c56dda4b9e8a658209fc162508091ed8b5732c0e8abe02aa19c705be3648d",
+    "cc115c6a9cdf5b7235ef40002d372f0971a0f5a36a40dc6dd9b604d2048fa206"
+  ],
+  "mode": "deterministic_code_poetry",
+  "model": null,
+  "mythos_reference": {
+    "arc": "THE_ECHO_COURT",
+    "foundation_sha256": "6ac0477992a8138d9a1695b2a94edaf07f537e496b9a0a3b93706bb42a4a7306",
+    "law": "CAUSE_REQUIRES_WITNESS",
+    "registry_sha256": "23af2356460953e0f20a99e895f4a48d7fb082e187a77791526fd605b66cf756"
+  },
+  "review_status": "automated_unreviewed",
+  "source_metadata": {
+    "boundaries": [
+      "PREDICT"
+    ],
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+  },
+  "source_watch_sha256": "514f0b125d279b1d11821966eceda4d50fcf5600d30faaa3a5b8325904bdca9f",
+  "title": "Chapter 000198: The Trial of the Synthetic Oracle"
+}

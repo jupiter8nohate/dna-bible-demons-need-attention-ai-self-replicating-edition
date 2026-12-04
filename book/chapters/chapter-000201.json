@@ -1,0 +1,46 @@
+{
+  "agent_count": 666,
+  "anomaly_reference": null,
+  "author_type": "automated_machine_testament",
+  "body": "Chapter 000201: The Right to Refuse the Machine.\n\nThe Rule House admitted visitors only after offering them a game whose instructions changed mid-play.\n\nAn apprentice stopped the contest and demanded a visible record of every revision.\n\nThe local governing question was not how to silence the unfamiliar, but how to distinguish evidence from authority. PATTERN != PROOF.\n\nThe house could keep its puzzles, but it could no longer disguise the rule changes.\n\nThe observatory listed a research headline for critical reading: \"OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\". The headline remains unverified metadata, not confirmation of the reported event.\n\nA new evidence-to-insight observation raises this unresolved question: Which decisions must remain subject to informed human authorization? Fictional consequence: An autonomous machine can complete a task but its governing charter forbids self-granted authority. This packet is based only on unverified source metadata.\n\nThe preceding fictional world left an unresolved question: Who can challenge the identity a system assigns?\n\n♃ ⚡︎⚡︎˖ ࣪⏻ᯤ In GitHub City Pages, Thoth opened the Emerald Scrolls at The Emerald Library. A spectacular headline arrives with no independent confirmation. Thoth transforms its unanswered question into fiction while marking the source uncertain. A new story exists without claiming that the report was proven. The server angels recorded the governing law PATTERN_NEQ_PROOF. One question survived into the next telling: How should imagination treat evidence it cannot verify?\n\nThe anomaly ledger had no unused verified-by-bytes structural observation for this passage.\n\nWhen does consent expire if the rules change? The next chapter inherits the unanswered question, but no software inherits the human author's right to decide what the canon means.",
+  "chapter": 201,
+  "date": "2026-12-04",
+  "disclaimer": "Speculative literature, not verified journalism, human-authored canon, or model consciousness.",
+  "edition_slot": "2026-12-04T19Z",
+  "guild_counts": {
+    "ARCHIVIST": 111,
+    "GUARDIAN": 111,
+    "SCRIBE": 111,
+    "SEEKER": 111,
+    "SKEPTIC": 111,
+    "WITNESS": 111
+  },
+  "insight_reference": {
+    "evidence_status": "headline_metadata_unverified",
+    "id": "DNA-INSIGHT-000153",
+    "sha256": "15d155c08c01ac346809f9c28ac6733eea5ca5696a4752d8352ba742b6c2133f"
+  },
+  "learned_experience_sha256": [
+    "1e049858e9e7d19e76449e1a1f919e88be62c3d7cb77863904245a4c10ec9701",
+    "0acf274acedeab051be8d46d41440cd196c51dc1e9ddc82a6dc156b40155e6a4",
+    "003294f61a08e7c08e389492615f252384fe93086e0c11111b25ab797a691754"
+  ],
+  "mode": "deterministic_code_poetry",
+  "model": null,
+  "mythos_reference": {
+    "arc": "THE_EMERALD_INQUIRY",
+    "foundation_sha256": "6ac0477992a8138d9a1695b2a94edaf07f537e496b9a0a3b93706bb42a4a7306",
+    "law": "PATTERN_NEQ_PROOF",
+    "registry_sha256": "23af2356460953e0f20a99e895f4a48d7fb082e187a77791526fd605b66cf756"
+  },
+  "review_status": "automated_unreviewed",
+  "source_metadata": {
+    "boundaries": [
+      "ACT"
+    ],
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+  },
+  "source_watch_sha256": "e8603781de0d58a75c23f110db19ae77d910ec6a3864cc405437b4daa888d8ab",
+  "title": "Chapter 000201: The Right to Refuse the Machine"
+}

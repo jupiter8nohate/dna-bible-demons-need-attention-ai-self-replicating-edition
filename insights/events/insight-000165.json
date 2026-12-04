@@ -1,0 +1,30 @@
+{
+  "boundary_ids": [
+    "PREDICT"
+  ],
+  "creative_prompt": "A citizen disputes a machine-produced identity score and demands an accountable review.",
+  "detected_at": "2026-12-04T10:20:51.145395Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000165",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "When does prediction become an illegitimate judgment of a person?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "military_security",
+    "privacy_surveillance"
+  ],
+  "snapshot_path": "snapshots/20261204T102051Z-cb1be1b6afa2.json",
+  "snapshot_sha256": "3f4edb1e471f98e24b19ea1d47ec4d44eeb08e3c4edb18b072159fc32cc870d2",
+  "source_key": "2cce3ffa05be21494f0d5dd97e5c19e0c6510c4b8c5e28b95b1e472a335e56d3",
+  "source_seen_at": "2026-12-04T04:20:32Z",
+  "source_title": "AI enables mass surveillance and profiling of the public, study warns",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+}

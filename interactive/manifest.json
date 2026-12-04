@@ -1392,6 +1392,13 @@
       "previous_sha256": "dbccf88ae579f9980adf332fc519288dbd8cba1ee89ce534a549aeed24e00bde",
       "sha256": "adabe58362ef9eb6e5a460141c816c3d29d7f8b65df8c8c9846540ce3c017060",
       "world_lens": "UNWRITTEN_MEMORY"
+    },
+    {
+      "chapter": 200,
+      "path": "stories/story-000200.json",
+      "previous_sha256": "adabe58362ef9eb6e5a460141c816c3d29d7f8b65df8c8c9846540ce3c017060",
+      "sha256": "bf1521e8079376571c414bf415f86b1d524e3757c1a4c74abc162e96d13d02d3",
+      "world_lens": "MASKS_OF_THE_LEDGER"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

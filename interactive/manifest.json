@@ -1406,6 +1406,13 @@
       "previous_sha256": "bf1521e8079376571c414bf415f86b1d524e3757c1a4c74abc162e96d13d02d3",
       "sha256": "f531f7b7011c032eab572ffa9c6704fdf99b1929869dd68a58c19d8eba024d0a",
       "world_lens": "GAME_OF_REFUSAL"
+    },
+    {
+      "chapter": 202,
+      "path": "stories/story-000202.json",
+      "previous_sha256": "f531f7b7011c032eab572ffa9c6704fdf99b1929869dd68a58c19d8eba024d0a",
+      "sha256": "f5029f4b41e1a560ff3427b5c883547a93db08069eb33dc380572e9c0590dbe3",
+      "world_lens": "FLOOR_OF_WITNESSES"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

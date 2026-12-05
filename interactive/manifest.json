@@ -1420,6 +1420,13 @@
       "previous_sha256": "f5029f4b41e1a560ff3427b5c883547a93db08069eb33dc380572e9c0590dbe3",
       "sha256": "7869a1751bafb92a71717ce64e10ea0fa2eb7f499ad37badc3b28b146fb9d9c0",
       "world_lens": "SENSORY_ECHO"
+    },
+    {
+      "chapter": 204,
+      "path": "stories/story-000204.json",
+      "previous_sha256": "7869a1751bafb92a71717ce64e10ea0fa2eb7f499ad37badc3b28b146fb9d9c0",
+      "sha256": "f197e85d164bbed1b0e53389c4094fbab4d036ba96743e693bc339713cd0a0f7",
+      "world_lens": "CASTE_OF_PREDICTIONS"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

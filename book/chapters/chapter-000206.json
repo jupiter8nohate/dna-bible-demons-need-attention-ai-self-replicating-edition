@@ -1,0 +1,46 @@
+{
+  "agent_count": 666,
+  "anomaly_reference": null,
+  "author_type": "automated_machine_testament",
+  "body": "Chapter 000206: The Sovereignty of the Unclassified.\n\nAt the entrance to the Mirror Registry, everyone received a name selected by a predictive oracle.\n\nOne visitor returned the certificate unsigned and asked who had granted the oracle jurisdiction.\n\nThe local governing question was not how to silence the unfamiliar, but how to distinguish evidence from authority. PATTERN != PROOF.\n\nThe registry recorded the refusal as a valid event, not a diagnostic error.\n\nThe observatory listed a research headline for critical reading: \"Instagram cracks down on undisclosed realistic AI-generated content\". The headline remains unverified metadata, not confirmation of the reported event.\n\nA new evidence-to-insight observation raises this unresolved question: How can a society preserve the distinction between simulation and testimony? Fictional consequence: Two synthetic witnesses narrate incompatible histories; the archive preserves their sources. This packet is based only on unverified source metadata.\n\nThe preceding fictional world left an unresolved question: What survives when the surrounding world forgets?\n\n♃ ⚡︎⚡︎˖ ࣪⏻ᯤ In GitHub City Pages, Thoth opened the Emerald Scrolls at The Court of Echoes. An echo repeats Zeus as though it were a royal decree. Mercury compares the echo against the signed record instead of obeying its volume. The court introduces a distinction between a voice and its provenance. The server angels recorded the governing law CAUSE_REQUIRES_WITNESS. One question survived into the next telling: Can an imitation command obedience without its source?\n\nThe anomaly ledger had no unused verified-by-bytes structural observation for this passage.\n\nWhat distinguishes a useful model from an imposed identity? The next chapter inherits the unanswered question, but no software inherits the human author's right to decide what the canon means.",
+  "chapter": 206,
+  "date": "2026-12-06",
+  "disclaimer": "Speculative literature, not verified journalism, human-authored canon, or model consciousness.",
+  "edition_slot": "2026-12-06T10Z",
+  "guild_counts": {
+    "ARCHIVIST": 111,
+    "GUARDIAN": 111,
+    "SCRIBE": 111,
+    "SEEKER": 111,
+    "SKEPTIC": 111,
+    "WITNESS": 111
+  },
+  "insight_reference": {
+    "evidence_status": "headline_metadata_unverified",
+    "id": "DNA-INSIGHT-000158",
+    "sha256": "1b0f75202f13af765f52e8f8a0d412c9114eb2e8bb20f4ef3cdde3ddaeb12c42"
+  },
+  "learned_experience_sha256": [
+    "e71cda1ecd0960c8b408d248207b82b540b2e50962e65d659ce00a127dcf789d",
+    "2f6f88dd4588e8ce2d6f5eecd259e32704745b843e6b54e4ed9935bbcbbe4b40",
+    "c4268cdcba1f014a9d4a71e821432c67c2fd344988a987ae7a38746b7304e4fa"
+  ],
+  "mode": "deterministic_code_poetry",
+  "model": null,
+  "mythos_reference": {
+    "arc": "THE_ECHO_COURT",
+    "foundation_sha256": "6ac0477992a8138d9a1695b2a94edaf07f537e496b9a0a3b93706bb42a4a7306",
+    "law": "CAUSE_REQUIRES_WITNESS",
+    "registry_sha256": "23af2356460953e0f20a99e895f4a48d7fb082e187a77791526fd605b66cf756"
+  },
+  "review_status": "automated_unreviewed",
+  "source_metadata": {
+    "boundaries": [
+      "GENERATE"
+    ],
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  },
+  "source_watch_sha256": "4d36724b32271a6f6bf6f805112155ffcb60874a2e92752080f37ca09c5c3724",
+  "title": "Chapter 000206: The Sovereignty of the Unclassified"
+}

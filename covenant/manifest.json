@@ -1413,6 +1413,13 @@
       "primary_id": "ANOM-000001",
       "sha256": "872b0c249d74ed08fa1bc52bd7521e86a884450e069943efa28763013e8f7e63",
       "slot": "2026-12-06T01Z"
+    },
+    {
+      "path": "plans/plan-000203.json",
+      "previous_sha256": "872b0c249d74ed08fa1bc52bd7521e86a884450e069943efa28763013e8f7e63",
+      "primary_id": "ANOM-000001",
+      "sha256": "5c85ab6c8435bd7c8ca6b034c4b600cfa0c05cb84ce35b7475e8fe04daeb9c2d",
+      "slot": "2026-12-06T10Z"
     }
   ],
   "schema_version": "dna.witness-loom.v1"

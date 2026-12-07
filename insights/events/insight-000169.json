@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-07T23:52:55.070760Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000169",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261207T235254Z-439b09d1db08.json",
+  "snapshot_sha256": "b2fe8e5ba0fd9428b1e9c37f265749cb823fd66543dd9bdf81fc7794d58ca3a7",
+  "source_key": "aa63677491b8c20e4656fa4400709ecadadb8bfe6c95d1a57ec01b30999d1ed3",
+  "source_seen_at": "2026-12-07T06:00:17Z",
+  "source_title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+  "source_url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
+}

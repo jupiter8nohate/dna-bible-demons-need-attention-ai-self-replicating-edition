@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-08T11:01:18.338521Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000170",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261208T110118Z-b5dc39503960.json",
+  "snapshot_sha256": "f627d5a40229271a1c5c7ccd91e8ae30d840bc62507a3c34d4ed0fc0d6946cfe",
+  "source_key": "99aa42efd920fcb460fd78d3298249913deac7b01a6a6150fadd2b8407097e03",
+  "source_seen_at": "2026-12-07T20:00:00Z",
+  "source_title": "Suno wants to redefine what counts as AI-generated music with new label",
+  "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+}

@@ -1687,6 +1687,14 @@
       "path": "worlds/realm-000211.json",
       "previous_sha256": "e355e8dd0d7ca9f4f01d16a0ae25b53e8c2a1268f3a52c01b274a545030314f0",
       "sha256": "f91222e9b02c13020f8bf27317821979cbaa65e7ee158fe856c82db563ff023d"
+    },
+    {
+      "chapter": 212,
+      "chapter_sha256": "10646e11df89a7b3e3e26cd9fceb0584bc57dc48e16f4b4f342c59ba45204f2c",
+      "lens_id": "MASKS_OF_THE_LEDGER",
+      "path": "worlds/realm-000212.json",
+      "previous_sha256": "f91222e9b02c13020f8bf27317821979cbaa65e7ee158fe856c82db563ff023d",
+      "sha256": "03354a553265a2ce8b008b3ed1590dbf808d8940c5ee96ff6afa44ce682e0949"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

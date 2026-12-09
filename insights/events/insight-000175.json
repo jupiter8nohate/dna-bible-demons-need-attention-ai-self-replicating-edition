@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-09T07:44:39.040816Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000175",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261209T074438Z-a7461733c1a4.json",
+  "snapshot_sha256": "3b5d789dd510c1ec04b80ac4cb16e5b16f20ac82b076600c2a656f690c251485",
+  "source_key": "832e158576841374548c5683c45a7d4565c2bb56c670e8a590b7ef256f12d304",
+  "source_seen_at": "2026-12-08T19:53:50Z",
+  "source_title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "source_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+}

@@ -1727,6 +1727,14 @@
       "path": "worlds/realm-000216.json",
       "previous_sha256": "cff66c090ff1a0abb4fdf6397148130c147c097c2daedd8a475e272429e8fa57",
       "sha256": "8b711de598147e2ecaccdd95108c724f411286a176abd7e33d5c54f2daccacec"
+    },
+    {
+      "chapter": 217,
+      "chapter_sha256": "6940782bd76cc43c36ea898387037faa91b5b580113b0df6cced90258a736d38",
+      "lens_id": "CLOCK_WITHOUT_MIDNIGHT",
+      "path": "worlds/realm-000217.json",
+      "previous_sha256": "8b711de598147e2ecaccdd95108c724f411286a176abd7e33d5c54f2daccacec",
+      "sha256": "ba7c7db8267fbf64d0aff565abb65109b036a03f77fa7e40d6f46046decb64ba"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

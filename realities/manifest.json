@@ -1743,6 +1743,14 @@
       "path": "worlds/realm-000218.json",
       "previous_sha256": "ba7c7db8267fbf64d0aff565abb65109b036a03f77fa7e40d6f46046decb64ba",
       "sha256": "34fb4c44bea2893a417adb8d3d5dd60235f60dfc2ddccc9aeb648f413ba68a57"
+    },
+    {
+      "chapter": 219,
+      "chapter_sha256": "4b6a4e0776698cc22c86bee97281baa0a76f17621802285e04dbc68964d0efed",
+      "lens_id": "NESTED_GARDEN",
+      "path": "worlds/realm-000219.json",
+      "previous_sha256": "34fb4c44bea2893a417adb8d3d5dd60235f60dfc2ddccc9aeb648f413ba68a57",
+      "sha256": "009ceb0eec34c5d05a2500168520f3da6cf19524d99fcdc5a2719d5454c0b1f0"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

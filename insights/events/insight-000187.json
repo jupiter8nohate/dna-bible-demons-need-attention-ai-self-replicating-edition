@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-14T10:52:03.225364Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000187",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "cybercrime"
+  ],
+  "snapshot_path": "snapshots/20261214T105203Z-d6c7d2aa537f.json",
+  "snapshot_sha256": "1581b713ab2728d4ba52252c1a139c88e44177676406d0a273e1b01f0fe69e2b",
+  "source_key": "2cc31cfc788505769965b190674e694224b2089110d869e4d665be2cedbb4a46",
+  "source_seen_at": "2026-12-13T15:00:00Z",
+  "source_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+}

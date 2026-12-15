@@ -1767,6 +1767,14 @@
       "path": "worlds/realm-000221.json",
       "previous_sha256": "a447ece067fa82f932a758fc043ff6966be89a02cf33f054048e3a78f7c326b6",
       "sha256": "d24686ce2c06dc37fcd41d76b807515b288c8dd701130324fe8c80f3ac8ece55"
+    },
+    {
+      "chapter": 222,
+      "chapter_sha256": "af2630db9d55888a82077f1d0e4455d1a938f8278cfc26232013f675e23a4f78",
+      "lens_id": "ECHO_OF_TOMORROW",
+      "path": "worlds/realm-000222.json",
+      "previous_sha256": "d24686ce2c06dc37fcd41d76b807515b288c8dd701130324fe8c80f3ac8ece55",
+      "sha256": "402bd768322904f32169cc622881d8298c8b5224b445123b83f9d2e3d99ab40c"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-15T08:46:16.615111Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000189",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "elections_information"
+  ],
+  "snapshot_path": "snapshots/20261215T084616Z-d65ceac860a9.json",
+  "snapshot_sha256": "0633152f8c4bf40eb5579d1bea8d0e4b25152bc2af3c14c60a68e73d0d96ffa1",
+  "source_key": "a39e4db7509a0f006482f5019a8f2fa97b494eb0b6350a7d1bfcf39a13f8bee6",
+  "source_seen_at": "2026-12-14T12:00:52Z",
+  "source_title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
+  "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes"
+}

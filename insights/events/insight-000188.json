@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-15T08:46:16.615111Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000188",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261215T084616Z-d65ceac860a9.json",
+  "snapshot_sha256": "0633152f8c4bf40eb5579d1bea8d0e4b25152bc2af3c14c60a68e73d0d96ffa1",
+  "source_key": "2ca3201d198b95d6f9bb466c2a6e6aac7857acd337949626e283333083795e10",
+  "source_seen_at": "2026-12-14T02:00:20Z",
+  "source_title": "How Chinese firms breathed life into dancing robots: will they ever outperform humans?",
+  "source_url": "https://www.scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans"
+}

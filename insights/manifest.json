@@ -1133,6 +1133,18 @@
       "previous_sha256": "ad5faa9962d73f1f5c8e2d4aef21ff01c1a2998bbe09d46cbc0f34a7af36dbac",
       "sha256": "d64dada1a7b13a316609ecfebad2b7a86e34984dbf6f06cfbc390c4dda52fa63",
       "source_key": "a39e4db7509a0f006482f5019a8f2fa97b494eb0b6350a7d1bfcf39a13f8bee6"
+    },
+    {
+      "path": "events/insight-000190.json",
+      "previous_sha256": "d64dada1a7b13a316609ecfebad2b7a86e34984dbf6f06cfbc390c4dda52fa63",
+      "sha256": "e7bc786e4a3b3c74eb112d22d3f8eb1605dea563c0fea9b2aa741dcf25e985cc",
+      "source_key": "15f35c074b7e41eb3203714deabb35d33f1b991bcf0d2979cf26e24f118ec693"
+    },
+    {
+      "path": "events/insight-000191.json",
+      "previous_sha256": "e7bc786e4a3b3c74eb112d22d3f8eb1605dea563c0fea9b2aa741dcf25e985cc",
+      "sha256": "305a7c2a36d030ce44bd63915a5594acfcae834be8e1eafea9d58fb6b714cd47",
+      "source_key": "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880"
     }
   ],
   "schema_version": "dna.insight-queue.v1"

@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-16T16:06:52.501686Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000194",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "elections_information"
+  ],
+  "snapshot_path": "snapshots/20261216T160652Z-09772c9c25fd.json",
+  "snapshot_sha256": "6c287f755225afe46c7e76cbef9071730117037cdd158bdeca56d3b1610c333d",
+  "source_key": "660eb7ba47311ead17162557a442477edfc3b2cbdfa5bcdde843680582a05352",
+  "source_seen_at": "2026-12-16T06:21:05Z",
+  "source_title": "'Deepfake' among 100 new AI terms developed for BSL users",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
+}

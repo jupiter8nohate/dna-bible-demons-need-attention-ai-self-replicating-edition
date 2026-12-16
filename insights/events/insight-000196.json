@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-16T23:07:49.576711Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000196",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "elections_information"
+  ],
+  "snapshot_path": "snapshots/20261216T230749Z-0b639800b981.json",
+  "snapshot_sha256": "309c4f78cbfe21cd1e48dcfac933201f4a4e22c509385d0614661297acedf800",
+  "source_key": "f967697d04752a5a0e5c6e20b33d401d9e13fb35cf98b8835a90fb7d2dedff5f",
+  "source_seen_at": "2026-12-16T11:08:31Z",
+  "source_title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+  "source_url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
+}

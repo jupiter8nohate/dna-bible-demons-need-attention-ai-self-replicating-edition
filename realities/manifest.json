@@ -1815,6 +1815,14 @@
       "path": "worlds/realm-000227.json",
       "previous_sha256": "e5a55035aa2dcdb48cc0d642ceb20079830218db886b6372fa822d0fed9de744",
       "sha256": "cc471fedde76871eb7724d1cb070b60964b8aac4c5e839656b406a0113afec68"
+    },
+    {
+      "chapter": 228,
+      "chapter_sha256": "b4082cb0a3093678868f14cc03402d400ac6ae7b31c730e4bf459f6eae88ce8e",
+      "lens_id": "CASTE_OF_PREDICTIONS",
+      "path": "worlds/realm-000228.json",
+      "previous_sha256": "cc471fedde76871eb7724d1cb070b60964b8aac4c5e839656b406a0113afec68",
+      "sha256": "734862f927b9f320b8720b9bd358d87027f8a6ba1f02d095fa64b28e843b2011"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

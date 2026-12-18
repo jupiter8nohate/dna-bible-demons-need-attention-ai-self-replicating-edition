@@ -1873,6 +1873,15 @@
       "previous_sha256": "16c4f53e7302f0e31930e2fd53b76a0aca6e6949b7831144f08257a74840b90c",
       "source_generated_at": "2026-12-18T09:43:36.678072Z",
       "article_count": 5
+    },
+    {
+      "captured_at": "2026-12-18T19:01:45.757934Z",
+      "path": "snapshots/20261218T190145Z-90ec358851a3.json",
+      "sha256": "258de2b17157695de5201579f898a7c13c17f7d6422bd3674918ef2692ace439",
+      "content_fingerprint": "a29894dd81d606648179cc8defd7d3878fee5df41c1a14bc8799c6d3e1868562",
+      "previous_sha256": "4818df311c9b54290ebfbb35d98e4c309eecb21ea48a6fe29d8cd70f02db11ee",
+      "source_generated_at": "2026-12-18T16:18:40.138677Z",
+      "article_count": 6
     }
   ]
 }

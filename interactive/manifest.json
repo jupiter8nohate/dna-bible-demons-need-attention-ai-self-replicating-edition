@@ -1623,6 +1623,13 @@
       "previous_sha256": "940761d59eb1b8129e25bf184659dc40fe2a488e1593c5989d662e5d909bfec6",
       "sha256": "684972fe498e406d4c510f30351190344d6ec8aa5b4d62e180abd5f5adb36241",
       "world_lens": "RECURSIVE_CITY"
+    },
+    {
+      "chapter": 233,
+      "path": "stories/story-000233.json",
+      "previous_sha256": "684972fe498e406d4c510f30351190344d6ec8aa5b4d62e180abd5f5adb36241",
+      "sha256": "c7390bcae61e914482b089ac23054784c3da5586cb225f85bc0223d74d4fa10f",
+      "world_lens": "SEED_OF_INTENTION"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

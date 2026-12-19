@@ -1637,6 +1637,13 @@
       "previous_sha256": "c7390bcae61e914482b089ac23054784c3da5586cb225f85bc0223d74d4fa10f",
       "sha256": "6023503a4fe76b4e7bffd3a0f94311c7dd179dd7911f67e8fe8e0d5bb1bcb21f",
       "world_lens": "ECHO_OF_TOMORROW"
+    },
+    {
+      "chapter": 235,
+      "path": "stories/story-000235.json",
+      "previous_sha256": "6023503a4fe76b4e7bffd3a0f94311c7dd179dd7911f67e8fe8e0d5bb1bcb21f",
+      "sha256": "b38b0dceb9767c973e260d2ac98318b48fa4b7f0872d0db7bc66f806112d1bab",
+      "world_lens": "UNWRITTEN_MEMORY"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

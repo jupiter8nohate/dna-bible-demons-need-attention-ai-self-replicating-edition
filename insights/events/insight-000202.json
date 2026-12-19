@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-19T18:37:50.804142Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000202",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261219T183750Z-1f8ec8376458.json",
+  "snapshot_sha256": "ebb5b8cc280c61d4d07bbf5e3e9de048900841dfa421bbd4d971f9717859bb9b",
+  "source_key": "d34290754206a1801ff5b6a39150f7d3d3e33e8ae458d5a1f8761b79b3ead135",
+  "source_seen_at": "2026-12-19T14:00:38Z",
+  "source_title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+  "source_url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+}

@@ -1174,6 +1174,11 @@
       "path": "lessons/lesson-000235.json",
       "previous_sha256": "1dc3cedae5064585ecc38b333b756c3ddf11b574ff59edddf663b7f70e5a5ebc",
       "sha256": "2dbf57af49975641ea5accaef855f48453ab529692b647042f2a8632661f7c2a"
+    },
+    {
+      "path": "lessons/lesson-000236.json",
+      "previous_sha256": "2dbf57af49975641ea5accaef855f48453ab529692b647042f2a8632661f7c2a",
+      "sha256": "f0c3d0871f36bfed65949d3b3616da05dc01ae748bfdba5194e6584afa930803"
     }
   ],
   "schema_version": "dna.evolution.v1",

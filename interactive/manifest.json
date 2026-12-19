@@ -1665,6 +1665,13 @@
       "previous_sha256": "3d24f7eed07c16add3440fd066fc37196469be6a650eca15632535da860e1fa3",
       "sha256": "e4af6ed6958d6c84539ddfd8c88ef48586974f701d26eb4c319166e56ed5a91a",
       "world_lens": "FLOOR_OF_WITNESSES"
+    },
+    {
+      "chapter": 239,
+      "path": "stories/story-000239.json",
+      "previous_sha256": "e4af6ed6958d6c84539ddfd8c88ef48586974f701d26eb4c319166e56ed5a91a",
+      "sha256": "1919c4d1a4b99873fd83106a63c8317e68e4e8b0c7034d477f73661cb6882473",
+      "world_lens": "SENSORY_ECHO"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

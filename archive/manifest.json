@@ -1936,6 +1936,15 @@
       "previous_sha256": "ebb5b8cc280c61d4d07bbf5e3e9de048900841dfa421bbd4d971f9717859bb9b",
       "source_generated_at": "2026-12-19T21:24:53.598675Z",
       "article_count": 6
+    },
+    {
+      "captured_at": "2026-12-20T01:08:54.103217Z",
+      "path": "snapshots/20261220T010854Z-24e61035cfef.json",
+      "sha256": "502caf4904d51c46071c75cec99b95cc0e9564c5cf479e18f001a88f6caf4aec",
+      "content_fingerprint": "cfe9739a8a546d3414c98d73c1e6cb7f373a0ab1970cb91eb112ebcaf70691ea",
+      "previous_sha256": "bd43deb42abef4a8660a152b9d2f908699f50fa21fdce98620a3ecad14f58d0c",
+      "source_generated_at": "2026-12-20T01:03:35.474222Z",
+      "article_count": 7
     }
   ]
 }

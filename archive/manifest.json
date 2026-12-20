@@ -1972,6 +1972,15 @@
       "previous_sha256": "9963ca61f40e921daea9a813a0baed0f682e3a3fd74c285b14cfdb446d574778",
       "source_generated_at": "2026-12-20T18:30:06.725721Z",
       "article_count": 5
+    },
+    {
+      "captured_at": "2026-12-20T22:33:50.181187Z",
+      "path": "snapshots/20261220T223350Z-1fa46879a400.json",
+      "sha256": "f22520520013694f64f3d0fe261bb608af7b035cf6a8ef506f0511b6ce8c1210",
+      "content_fingerprint": "df3bdb5a7d74d7b1d043323547929792b20fcc1944db13349c2d9fdf70432876",
+      "previous_sha256": "0df1c83487e0e68cdd9962a8355c782f75cf763f86d20a59a89b1765c5d5a408",
+      "source_generated_at": "2026-12-20T22:28:45.220653Z",
+      "article_count": 4
     }
   ]
 }

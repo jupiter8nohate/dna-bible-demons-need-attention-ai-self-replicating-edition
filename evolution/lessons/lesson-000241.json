@@ -1,0 +1,22 @@
+{
+  "authority": "advisory_only",
+  "chapter_id": 244,
+  "chapter_mode": "deterministic_code_poetry",
+  "chapter_sha256": "ce55448183b9bb76eea56b5cfdda2106fa5e1892eb93888a759aa1919e2ac9cd",
+  "focus_id": "ANOM-000001",
+  "id": 241,
+  "observations": [
+    "no_verified_model_writing",
+    "unverified_source_requires_witness_debt"
+  ],
+  "plan_sha256": "91780878e337c383ec637e2b122b3102c96b9c017e24bab0bd21fe2f4ba668b4",
+  "previous_chapter_similarity": 0.6917,
+  "recommendations": [
+    "Keep deterministic author labeling; do not claim multi-model creativity.",
+    "Preserve attribution and uncertainty; never promote metadata to proof."
+  ],
+  "schema_version": "dna.evolution.v1",
+  "scope": "learning_note_not_code_change_or_truth_verification",
+  "slot": "2026-12-20T22Z",
+  "status": "provisional_unreviewed"
+}

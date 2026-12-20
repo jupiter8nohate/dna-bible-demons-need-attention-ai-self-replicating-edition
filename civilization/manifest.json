@@ -1919,6 +1919,14 @@
       "previous_sha256": "43ea24deed723a0fc2b557f4b4575027ef2ffb38348260da1c09ca83445de268",
       "sha256": "a83f433dbe524f34dba7f49964a352cdafc43ee2b70d2b6462b59233b7a77883",
       "slot": "2026-12-20T18Z"
+    },
+    {
+      "creative_mode": "deterministic_fiction",
+      "day": 241,
+      "path": "days/day-000241.json",
+      "previous_sha256": "a83f433dbe524f34dba7f49964a352cdafc43ee2b70d2b6462b59233b7a77883",
+      "sha256": "08b15c055193882f4fc92e3d85e86ba53333810f7d0a75d3252f7f3acf4f9b95",
+      "slot": "2026-12-20T22Z"
     }
   ],
   "schema_version": "dna.github-town-civilization.v1"

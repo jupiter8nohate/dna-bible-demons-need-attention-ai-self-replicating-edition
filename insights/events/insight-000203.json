@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-20T13:32:36.567801Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000203",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "finance"
+  ],
+  "snapshot_path": "snapshots/20261220T133236Z-2c354f4933be.json",
+  "snapshot_sha256": "9963ca61f40e921daea9a813a0baed0f682e3a3fd74c285b14cfdb446d574778",
+  "source_key": "c51e53e964977cb5f73d3afe06cbbbe117c704ee371b10e3033702c951a1f5ee",
+  "source_seen_at": "2026-12-20T11:04:24Z",
+  "source_title": "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
+  "source_url": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal"
+}

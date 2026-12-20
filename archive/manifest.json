@@ -1954,6 +1954,15 @@
       "previous_sha256": "502caf4904d51c46071c75cec99b95cc0e9564c5cf479e18f001a88f6caf4aec",
       "source_generated_at": "2026-12-20T06:27:48.807214Z",
       "article_count": 6
+    },
+    {
+      "captured_at": "2026-12-20T13:32:36.233834Z",
+      "path": "snapshots/20261220T133236Z-2c354f4933be.json",
+      "sha256": "9963ca61f40e921daea9a813a0baed0f682e3a3fd74c285b14cfdb446d574778",
+      "content_fingerprint": "f17004149dd2ea31447c19ed8c9831b6dad179b2f377b2672ee1ca46d3217cd0",
+      "previous_sha256": "b098753f36a2935d97e7b8f731b5237ad80f7b8b4604fd10304914a526e66ea0",
+      "source_generated_at": "2026-12-20T13:26:35.809947Z",
+      "article_count": 7
     }
   ]
 }

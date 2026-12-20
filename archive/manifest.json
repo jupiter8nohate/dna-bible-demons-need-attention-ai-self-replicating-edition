@@ -1963,6 +1963,15 @@
       "previous_sha256": "b098753f36a2935d97e7b8f731b5237ad80f7b8b4604fd10304914a526e66ea0",
       "source_generated_at": "2026-12-20T13:26:35.809947Z",
       "article_count": 7
+    },
+    {
+      "captured_at": "2026-12-20T18:36:38.541097Z",
+      "path": "snapshots/20261220T183638Z-700de3c15a22.json",
+      "sha256": "0df1c83487e0e68cdd9962a8355c782f75cf763f86d20a59a89b1765c5d5a408",
+      "content_fingerprint": "beafa1c30f6f26d6f4f4f1675be8e904c72765a1dc1b51dda9d3897a818ab14d",
+      "previous_sha256": "9963ca61f40e921daea9a813a0baed0f682e3a3fd74c285b14cfdb446d574778",
+      "source_generated_at": "2026-12-20T18:30:06.725721Z",
+      "article_count": 5
     }
   ]
 }

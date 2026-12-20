@@ -1693,6 +1693,13 @@
       "previous_sha256": "3e176f5377fd88f0953996b82c6dcab55ffecf6b9128545ef4d5226804364fdb",
       "sha256": "1e493fbc80c83e35eb58377ca3f3d08ffb7099fe4cb4f7ff99932c53827a5d13",
       "world_lens": "MIRROR_OF_CONSENT"
+    },
+    {
+      "chapter": 243,
+      "path": "stories/story-000243.json",
+      "previous_sha256": "1e493fbc80c83e35eb58377ca3f3d08ffb7099fe4cb4f7ff99932c53827a5d13",
+      "sha256": "2e01323691b0d6f0615b98958054efe09a6df79acdd32d79270c4b59f64f66d0",
+      "world_lens": "NESTED_GARDEN"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

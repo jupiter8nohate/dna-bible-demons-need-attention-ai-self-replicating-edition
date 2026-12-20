@@ -1945,6 +1945,15 @@
       "previous_sha256": "bd43deb42abef4a8660a152b9d2f908699f50fa21fdce98620a3ecad14f58d0c",
       "source_generated_at": "2026-12-20T01:03:35.474222Z",
       "article_count": 7
+    },
+    {
+      "captured_at": "2026-12-20T06:36:59.797248Z",
+      "path": "snapshots/20261220T063659Z-529586bc602d.json",
+      "sha256": "b098753f36a2935d97e7b8f731b5237ad80f7b8b4604fd10304914a526e66ea0",
+      "content_fingerprint": "b27aff01e8c7ec2e8670f1d6ff3d7101876bc07aee39776e973ffdd9602e3f8e",
+      "previous_sha256": "502caf4904d51c46071c75cec99b95cc0e9564c5cf479e18f001a88f6caf4aec",
+      "source_generated_at": "2026-12-20T06:27:48.807214Z",
+      "article_count": 6
     }
   ]
 }

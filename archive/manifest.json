@@ -1990,6 +1990,15 @@
       "previous_sha256": "f22520520013694f64f3d0fe261bb608af7b035cf6a8ef506f0511b6ce8c1210",
       "source_generated_at": "2026-12-21T02:13:27.060319Z",
       "article_count": 5
+    },
+    {
+      "captured_at": "2026-12-21T09:14:01.920973Z",
+      "path": "snapshots/20261221T091401Z-bd5cc58ae306.json",
+      "sha256": "3aef41b66af7ffea332fbb608710530c8cac42c487b3bd07ff019f8a112e1911",
+      "content_fingerprint": "d92e325a6fcf2d923d063bcd9eaf9a135758c36a4748b3fc446bf15329699614",
+      "previous_sha256": "ee05d4d6f2db4e2d54b4b679420ea81b05b4b9e3657bea9e20e81e0e41886dcb",
+      "source_generated_at": "2026-12-21T09:01:47.798078Z",
+      "article_count": 6
     }
   ]
 }

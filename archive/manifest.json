@@ -1999,6 +1999,15 @@
       "previous_sha256": "ee05d4d6f2db4e2d54b4b679420ea81b05b4b9e3657bea9e20e81e0e41886dcb",
       "source_generated_at": "2026-12-21T09:01:47.798078Z",
       "article_count": 6
+    },
+    {
+      "captured_at": "2026-12-21T19:13:29.372815Z",
+      "path": "snapshots/20261221T191329Z-3af5cce46d84.json",
+      "sha256": "8d2deb3554338b79fc48fe5775ed247517d67cd3c194188d1905ed3c91f8f8c3",
+      "content_fingerprint": "7b381bffff7b595e202e1826342a049c3f54a9722cfdf033ac187231e911de96",
+      "previous_sha256": "3aef41b66af7ffea332fbb608710530c8cac42c487b3bd07ff019f8a112e1911",
+      "source_generated_at": "2026-12-21T19:05:14.041295Z",
+      "article_count": 6
     }
   ]
 }

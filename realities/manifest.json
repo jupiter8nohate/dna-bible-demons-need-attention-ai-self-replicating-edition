@@ -1967,6 +1967,14 @@
       "path": "worlds/realm-000246.json",
       "previous_sha256": "04c346021786cf951349240b04bd3c2f94e8357fe347fcf6d572ee0ce0c769da",
       "sha256": "3805ef09a4296f83ae055e28c040e5d9c8ae9405019d6336cdcfe856d7391d54"
+    },
+    {
+      "chapter": 247,
+      "chapter_sha256": "c08392d7776fc77ac09d23aa5567dcd84239ef468cb7328f5af63111b0de368b",
+      "lens_id": "UNWRITTEN_MEMORY",
+      "path": "worlds/realm-000247.json",
+      "previous_sha256": "3805ef09a4296f83ae055e28c040e5d9c8ae9405019d6336cdcfe856d7391d54",
+      "sha256": "3ee3cc6a12e64efd78786fbb87efc5f904d743c35584d17230dc41a7f061f850"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

@@ -1951,6 +1951,14 @@
       "path": "worlds/realm-000244.json",
       "previous_sha256": "094ae7e6401434bfd191f73866e1b4323021c2df4d0ea880490c14664cd61af1",
       "sha256": "404c7fd22bda08531ac3744e1981e3d4ba050bf2e581b5b4adb4c11eefffb36d"
+    },
+    {
+      "chapter": 245,
+      "chapter_sha256": "31f433c1420ba9a4bd1f09dc14dab77af0823ecd13f729791a80069eeefe75db",
+      "lens_id": "SEED_OF_INTENTION",
+      "path": "worlds/realm-000245.json",
+      "previous_sha256": "404c7fd22bda08531ac3744e1981e3d4ba050bf2e581b5b4adb4c11eefffb36d",
+      "sha256": "04c346021786cf951349240b04bd3c2f94e8357fe347fcf6d572ee0ce0c769da"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

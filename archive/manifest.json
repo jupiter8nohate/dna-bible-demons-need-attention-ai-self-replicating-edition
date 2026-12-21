@@ -1981,6 +1981,15 @@
       "previous_sha256": "0df1c83487e0e68cdd9962a8355c782f75cf763f86d20a59a89b1765c5d5a408",
       "source_generated_at": "2026-12-20T22:28:45.220653Z",
       "article_count": 4
+    },
+    {
+      "captured_at": "2026-12-21T02:20:08.591806Z",
+      "path": "snapshots/20261221T022008Z-6c10c8d1ba60.json",
+      "sha256": "ee05d4d6f2db4e2d54b4b679420ea81b05b4b9e3657bea9e20e81e0e41886dcb",
+      "content_fingerprint": "b2e6b04086dcc88a3e44c7278126a84eddf2d7be47e402ea8e4c1f8189b3789c",
+      "previous_sha256": "f22520520013694f64f3d0fe261bb608af7b035cf6a8ef506f0511b6ce8c1210",
+      "source_generated_at": "2026-12-21T02:13:27.060319Z",
+      "article_count": 5
     }
   ]
 }

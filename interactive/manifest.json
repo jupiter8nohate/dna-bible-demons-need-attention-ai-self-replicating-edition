@@ -1735,6 +1735,13 @@
       "previous_sha256": "e91d247164e4bd51a78a9b3d61e6c82d85d024dc2162445e8a25c81bbeab2602",
       "sha256": "fe0a626a544a5fe0398615e8701559b7071ef64410512e2989a4b20ed3abda04",
       "world_lens": "MASKS_OF_THE_LEDGER"
+    },
+    {
+      "chapter": 249,
+      "path": "stories/story-000249.json",
+      "previous_sha256": "fe0a626a544a5fe0398615e8701559b7071ef64410512e2989a4b20ed3abda04",
+      "sha256": "6f16e675f7651dc57ba80f850603423007c9990818f781980b313882c1a13582",
+      "world_lens": "GAME_OF_REFUSAL"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

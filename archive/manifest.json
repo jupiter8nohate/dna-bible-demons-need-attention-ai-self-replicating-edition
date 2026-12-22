@@ -2017,6 +2017,15 @@
       "previous_sha256": "8d2deb3554338b79fc48fe5775ed247517d67cd3c194188d1905ed3c91f8f8c3",
       "source_generated_at": "2026-12-22T01:30:31.539784Z",
       "article_count": 8
+    },
+    {
+      "captured_at": "2026-12-22T09:10:14.983933Z",
+      "path": "snapshots/20261222T091014Z-6999fc05133b.json",
+      "sha256": "6a970cefb30fb562a5a50d825b81fb00713f1700973d24f03f7d65e9ed509432",
+      "content_fingerprint": "0ff4641b80b3dff48fcd8cfe9ee75e49ead338ed71104ff058db3dfbdb719e0b",
+      "previous_sha256": "7f3c47ebf163cb6546bc7323ab851e2297a45f2b439c0a08b9009b41b09fa666",
+      "source_generated_at": "2026-12-22T09:00:15.828125Z",
+      "article_count": 9
     }
   ]
 }

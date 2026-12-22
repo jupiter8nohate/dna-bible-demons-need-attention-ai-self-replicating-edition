@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "PREDICT"
+  ],
+  "creative_prompt": "A citizen disputes a machine-produced identity score and demands an accountable review.",
+  "detected_at": "2026-12-22T16:58:23.567205Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000208",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "When does prediction become an illegitimate judgment of a person?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261222T165823Z-99ae00dc46e2.json",
+  "snapshot_sha256": "3e728eaffec217feaccaf970bdfb5d54b50d5fe00f6957d0d7b2b740bb9a5e88",
+  "source_key": "71830c9c9fd9df7683bb4cccedcf00be6448c0fe7da4d434edc2481a5fd5f375",
+  "source_seen_at": "2026-12-22T14:33:22Z",
+  "source_title": "AI changed work in 2026 – just not how most predicted",
+  "source_url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs"
+}

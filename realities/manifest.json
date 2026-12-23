@@ -2007,6 +2007,14 @@
       "path": "worlds/realm-000251.json",
       "previous_sha256": "f55066e74b05a1b00068dba906f47c45ca525ffa6cff55f3156d3e809ca11286",
       "sha256": "87c0d4cca3bb65b851e37a2407932152ba64f6b0347dde45471610b45455a37c"
+    },
+    {
+      "chapter": 252,
+      "chapter_sha256": "28640f42d802457f71561edd197d2187fb8fb3e3e7b374dbf5d914ba2004e79a",
+      "lens_id": "CASTE_OF_PREDICTIONS",
+      "path": "worlds/realm-000252.json",
+      "previous_sha256": "87c0d4cca3bb65b851e37a2407932152ba64f6b0347dde45471610b45455a37c",
+      "sha256": "29d72c1aa3a4673473075773fc4253ee62b3759178e0c8f988802d7798c5899f"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

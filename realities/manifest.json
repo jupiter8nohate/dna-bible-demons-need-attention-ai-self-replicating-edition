@@ -2023,6 +2023,14 @@
       "path": "worlds/realm-000253.json",
       "previous_sha256": "29d72c1aa3a4673473075773fc4253ee62b3759178e0c8f988802d7798c5899f",
       "sha256": "1cac07a9bc9f39866e05db0ebee6acc17439489c5f24e51a471789e071364df3"
+    },
+    {
+      "chapter": 254,
+      "chapter_sha256": "76ecce5da28f557692cef80f4b220f753e7176eace1792f1d96224d4e98a6dfd",
+      "lens_id": "MIRROR_OF_CONSENT",
+      "path": "worlds/realm-000254.json",
+      "previous_sha256": "1cac07a9bc9f39866e05db0ebee6acc17439489c5f24e51a471789e071364df3",
+      "sha256": "87b420b592eda23dcd20211be108d225126924ab615cacdb07036a8a10e6801f"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-23T10:27:07.432281Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000214",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "finance"
+  ],
+  "snapshot_path": "snapshots/20261223T102707Z-3510fd260e56.json",
+  "snapshot_sha256": "4f4e193bd319706791925487db8f478b3eaa8039567ffc882feee1fa799f64b2",
+  "source_key": "033e00ca939b7cd57d2501bcfdc7aa89b599b8b60f38dc26a59565db7cf9e5e0",
+  "source_seen_at": "2026-12-23T04:00:09Z",
+  "source_title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+  "source_url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china"
+}

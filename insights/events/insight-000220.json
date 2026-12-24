@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-24T18:56:48.189755Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000220",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261224T185648Z-09c0ab071b93.json",
+  "snapshot_sha256": "39ce065281d4588833cea4ee28461479e29bb534d273cf53a964c160f216dcb9",
+  "source_key": "47565e6d7e7ff23b933659f82ea428fb9a75c1ee3b3d07c044e7607b89c06e6f",
+  "source_seen_at": "2026-12-24T13:00:08Z",
+  "source_title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+  "source_url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+}

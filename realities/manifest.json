@@ -2039,6 +2039,14 @@
       "path": "worlds/realm-000255.json",
       "previous_sha256": "87b420b592eda23dcd20211be108d225126924ab615cacdb07036a8a10e6801f",
       "sha256": "7ba7ff849f5282fb2f28f3e4af1da8fcd811ff8faa6e3cf92f68d2bf399915e1"
+    },
+    {
+      "chapter": 256,
+      "chapter_sha256": "4bcce5df1ee81970b32796867a61dc2299af85a630d4760226fdd74b4c8f63ac",
+      "lens_id": "RECURSIVE_CITY",
+      "path": "worlds/realm-000256.json",
+      "previous_sha256": "7ba7ff849f5282fb2f28f3e4af1da8fcd811ff8faa6e3cf92f68d2bf399915e1",
+      "sha256": "d3498fa20b8e9a79a9078e95eea2c9e0f65415dab3cf96f741b0569051d64510"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

@@ -1511,6 +1511,12 @@
       "path": "days/day-000252.json",
       "previous_sha256": "59e616cd6ac8b9710a9ca6998b4121e5cbf6a0fc85c9b52438ec8507f38f9a5a",
       "sha256": "f8b785cf409ad3652e84ba9a7d0ac1c933cf3e4d00acd8eef6168443df6742c4"
+    },
+    {
+      "day": 253,
+      "path": "days/day-000253.json",
+      "previous_sha256": "f8b785cf409ad3652e84ba9a7d0ac1c933cf3e4d00acd8eef6168443df6742c4",
+      "sha256": "33d9483b2d90264e378e136e4223c96d6906d03b3682f207c47083a407d4a429"
     }
   ],
   "schema_version": "dna.symbol-events.v1"

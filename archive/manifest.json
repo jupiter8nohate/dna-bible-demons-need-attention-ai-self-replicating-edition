@@ -2080,6 +2080,15 @@
       "previous_sha256": "7ab53507434d5c1a429bc1a0cdd28c788bfb5096a1628f44caa8775578f9f2e4",
       "source_generated_at": "2026-12-23T23:03:58.699519Z",
       "article_count": 10
+    },
+    {
+      "captured_at": "2026-12-24T03:27:48.133106Z",
+      "path": "snapshots/20261224T032748Z-40f4f6386aaf.json",
+      "sha256": "993279f83991efaecb37848690472be1d97854e668a1a04e8047f4a8f9ea29d9",
+      "content_fingerprint": "4f942560f3e0bfe0c5d383a4f593cf065bb3a08e426fff740374a37a4fa6e4fa",
+      "previous_sha256": "27d0acc953077009679577aefecb8770a7d92ecdd8bdd75cc7dcc8ba11d37d24",
+      "source_generated_at": "2026-12-24T03:21:28.476410Z",
+      "article_count": 11
     }
   ]
 }

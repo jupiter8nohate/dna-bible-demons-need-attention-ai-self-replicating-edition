@@ -2087,6 +2087,14 @@
       "path": "worlds/realm-000261.json",
       "previous_sha256": "231eb8fa6e299611461b163b9f9ac7c71777a112a130d02e0fc76fcf031a192b",
       "sha256": "97b554f566b7a2166ad0cc075a15c16620d9b6d2ce33a2063107aac87936ec3c"
+    },
+    {
+      "chapter": 262,
+      "chapter_sha256": "8fc816343e870e1ce942178b0d8e8730a89930cfb2ad4ebc4651fa15e0c107e9",
+      "lens_id": "FLOOR_OF_WITNESSES",
+      "path": "worlds/realm-000262.json",
+      "previous_sha256": "97b554f566b7a2166ad0cc075a15c16620d9b6d2ce33a2063107aac87936ec3c",
+      "sha256": "0fd98141c68e38ffe58adab1aa3f080f39610c3c0b571ef12821f3e15a42182f"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

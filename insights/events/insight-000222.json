@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-25T06:28:17.495581Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000222",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261225T062817Z-82ffd6a1ed59.json",
+  "snapshot_sha256": "d256b8cfbde4151f0ab766ce3a7fd0d27b9a5e2a8d3514a8324da66559ceb44a",
+  "source_key": "ccd187cca5587375c9fdd0e47ae4da07c5caadfb167086caa41761dce0073134",
+  "source_seen_at": "2026-12-25T05:00:44Z",
+  "source_title": "Experience: I turned myself into a human chatbot",
+  "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot"
+}

@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-26T23:46:06.492803Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000224",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "healthcare"
+  ],
+  "snapshot_path": "snapshots/20261226T234606Z-14d90d3a6010.json",
+  "snapshot_sha256": "f7759aa1ca3f518c87339da8233d762dfefdbc967ce90ca944e97b388a1a7308",
+  "source_key": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
+  "source_seen_at": "2026-12-26T18:25:12Z",
+  "source_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+}

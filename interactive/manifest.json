@@ -1833,6 +1833,13 @@
       "previous_sha256": "91904771bc8366533b998cd9b4b866f6d96e6501508388e53c76b20857943380",
       "sha256": "9559283f5b5e71fdac29cc8a85dc46d6739438406dd5bc113efaf36fec7640ec",
       "world_lens": "FLOOR_OF_WITNESSES"
+    },
+    {
+      "chapter": 263,
+      "path": "stories/story-000263.json",
+      "previous_sha256": "9559283f5b5e71fdac29cc8a85dc46d6739438406dd5bc113efaf36fec7640ec",
+      "sha256": "7055b62d5ac4cfd573ffd3a928ae20c956f45a17dac74a377bbf2a9a2a534420",
+      "world_lens": "SENSORY_ECHO"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

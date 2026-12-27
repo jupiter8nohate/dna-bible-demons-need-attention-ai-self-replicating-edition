@@ -1343,6 +1343,18 @@
       "previous_sha256": "8e6b9a35d0d27b23f75954aa60d0d4cd98016474b31d4779e35074914745e6c2",
       "sha256": "12f2f423aa95ea950a05d2b77e8171edee555d23b1b54d35b0e224e8e5f1f3a8",
       "source_key": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72"
+    },
+    {
+      "path": "events/insight-000225.json",
+      "previous_sha256": "12f2f423aa95ea950a05d2b77e8171edee555d23b1b54d35b0e224e8e5f1f3a8",
+      "sha256": "59c651c887a6baadc700d41b6553c7cc184fbe386e46fa0ecb0a4cac619bd5f3",
+      "source_key": "a2abdffc991a5b2b4a1aefe5b92d28d3eda4dfd8949f92100dcc75286d6131e1"
+    },
+    {
+      "path": "events/insight-000226.json",
+      "previous_sha256": "59c651c887a6baadc700d41b6553c7cc184fbe386e46fa0ecb0a4cac619bd5f3",
+      "sha256": "d422b7641ba4bc7bd8a70643e3807ae52cc0a895b503ae82e91c5b26c2073b7f",
+      "source_key": "abdf97ee832550c0b888d666c30d0c8cc5ffaf8b64ada8b08923e025a4ac650d"
     }
   ],
   "schema_version": "dna.insight-queue.v1"

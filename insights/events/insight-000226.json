@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-27T18:57:06.760142Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000226",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261227T185706Z-7d8c5b446b7d.json",
+  "snapshot_sha256": "c14baffe6899ecd6a878ee161444a463d58cf864f7b0315537723fe6a9fa1af7",
+  "source_key": "abdf97ee832550c0b888d666c30d0c8cc5ffaf8b64ada8b08923e025a4ac650d",
+  "source_seen_at": "2026-12-27T16:02:01Z",
+  "source_title": "AI-generated words and images require human oversight | Letters",
+  "source_url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight"
+}

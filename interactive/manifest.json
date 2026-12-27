@@ -1868,6 +1868,13 @@
       "previous_sha256": "b8c7a57197d17b636efaa2947850317d66b74cb52a84bd9f1cb7c40d488ce8ac",
       "sha256": "4e79fe6311092a297178516285c5215ef37af2809543cad1f29652d7bd05752d",
       "world_lens": "NESTED_GARDEN"
+    },
+    {
+      "chapter": 268,
+      "path": "stories/story-000268.json",
+      "previous_sha256": "4e79fe6311092a297178516285c5215ef37af2809543cad1f29652d7bd05752d",
+      "sha256": "b03832afa0400261a225d4a4a351cc0c307ed799a2ffaaf90a81b96135afc95e",
+      "world_lens": "RECURSIVE_CITY"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

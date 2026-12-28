@@ -2233,6 +2233,15 @@
       "previous_sha256": "a099a6572f92bc46c03371fd7fce58c321a933b8c5cb4f2d7c673889dfd03209",
       "source_generated_at": "2026-12-28T08:19:31.845837Z",
       "article_count": 5
+    },
+    {
+      "captured_at": "2026-12-28T22:43:12.906308Z",
+      "path": "snapshots/20261228T224312Z-057c6844c46e.json",
+      "sha256": "70f62b5e558cc0e76e5f5495ac7466d84f15534fad6c925f18c7e1f865f57709",
+      "content_fingerprint": "0cc6eb84c4b44c37094a7fc6b743a3a698dfdbda15f8c85d24e8783af0b6d636",
+      "previous_sha256": "83884b6723826d7f58e7d05d176065081dfe9798fb7e7da8853f44a4ddf60e44",
+      "source_generated_at": "2026-12-28T20:05:28.802745Z",
+      "article_count": 7
     }
   ]
 }

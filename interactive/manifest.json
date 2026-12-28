@@ -1910,6 +1910,13 @@
       "previous_sha256": "69b75aff03b2124100b3e6b098a843a27780f29fff65563939e98000e86ee23f",
       "sha256": "ad3e124d06f353224e75cd56e3df52f961adeb8ebdc26485b018ee1b3e063068",
       "world_lens": "GAME_OF_REFUSAL"
+    },
+    {
+      "chapter": 274,
+      "path": "stories/story-000274.json",
+      "previous_sha256": "ad3e124d06f353224e75cd56e3df52f961adeb8ebdc26485b018ee1b3e063068",
+      "sha256": "891bc112e791c1f863835cc94aae5ed18210ee111e5cb6eb042e59aeb8589206",
+      "world_lens": "FLOOR_OF_WITNESSES"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

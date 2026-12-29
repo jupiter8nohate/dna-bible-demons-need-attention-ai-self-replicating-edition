@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-29T13:43:06.285074Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000230",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261229T134306Z-97256e4d7ff0.json",
+  "snapshot_sha256": "640459a265b2707a2bb605260416bdf7798620841eef7737efa09ae14f2443cd",
+  "source_key": "f091a6d3d4e759973f3ea5335f79e9cd1174873d60261b6c89be9d0c47051204",
+  "source_seen_at": "2026-12-29T03:00:37Z",
+  "source_title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+  "source_url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast"
+}

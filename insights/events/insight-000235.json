@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2026-12-30T09:33:55.610752Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000235",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20261230T093355Z-0f0c8f5b316f.json",
+  "snapshot_sha256": "69fd4988857c445c7e568d8e792b753a4fc171c3f2d678783729aa46c2d96aff",
+  "source_key": "dfc88c23f5eae565c2455f11728423c72272f89cce367ac3ad595701f659914a",
+  "source_seen_at": "2026-12-30T03:00:09Z",
+  "source_title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+  "source_url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast"
+}

@@ -3334,6 +3334,18 @@
       "receipt_path": "receipts/cycle-000278.json",
       "receipt_sha256": "38deb1ca91d54ed03ccbd81a1b208c5a28fe16236900c6345adccbb6c5ec3fef",
       "sha256": "f3ca342ad134e107b4b2707c7000c08f0cd9fe273ccf6f75a6b06716240a20e8"
+    },
+    {
+      "date": "2026-12-30",
+      "edition_slot": "2026-12-30T09Z",
+      "id": 279,
+      "mode": "deterministic_code_poetry",
+      "model": null,
+      "path": "chapters/chapter-000279.json",
+      "previous_sha256": "f3ca342ad134e107b4b2707c7000c08f0cd9fe273ccf6f75a6b06716240a20e8",
+      "receipt_path": "receipts/cycle-000279.json",
+      "receipt_sha256": "92ceaf3ce23898830405b7537e15b1e44daf2e4ced30be21f1dde1981e6c8941",
+      "sha256": "defccc35323c8f4732c174a053112137f36edf674da28bdbdf5e0c62a2b441d1"
     }
   ],
   "human_canon": "https://github.com/jupiter8nohate/computational-metacognitive-bilingualism",

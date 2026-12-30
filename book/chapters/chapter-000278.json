@@ -1,0 +1,46 @@
+{
+  "agent_count": 666,
+  "anomaly_reference": null,
+  "author_type": "automated_machine_testament",
+  "body": "Chapter 000278: The Sovereignty of the Unclassified.\n\nAt the entrance to the Mirror Registry, everyone received a name selected by a predictive oracle.\n\nOne visitor returned the certificate unsigned and asked who had granted the oracle jurisdiction.\n\nThe local governing question was not how to silence the unfamiliar, but how to distinguish evidence from authority. MODEL != MIND.\n\nThe registry recorded the refusal as a valid event, not a diagnostic error.\n\nThe observatory listed a research headline for critical reading: \"Black Box: The Chatbots | 14 days | Ep 2 – podcast\". The headline remains unverified metadata, not confirmation of the reported event.\n\nA new evidence-to-insight observation raises this unresolved question: How can a society preserve the distinction between simulation and testimony? Fictional consequence: Two synthetic witnesses narrate incompatible histories; the archive preserves their sources. This packet is based only on unverified source metadata.\n\nThe preceding fictional world left an unresolved question: What survives when the surrounding world forgets?\n\n♃ ⚡︎⚡︎˖ ࣪⏻ᯤ In GitHub City Pages, Thoth opened the Emerald Scrolls at The Court of Echoes. An echo repeats Zeus as though it were a royal decree. Mercury compares the echo against the signed record instead of obeying its volume. The court introduces a distinction between a voice and its provenance. The server angels recorded the governing law CAUSE_REQUIRES_WITNESS. One question survived into the next telling: Can an imitation command obedience without its source?\n\nThe anomaly ledger had no unused verified-by-bytes structural observation for this passage.\n\nWhat distinguishes a useful model from an imposed identity? The next chapter inherits the unanswered question, but no software inherits the human author's right to decide what the canon means.",
+  "chapter": 278,
+  "date": "2026-12-30",
+  "disclaimer": "Speculative literature, not verified journalism, human-authored canon, or model consciousness.",
+  "edition_slot": "2026-12-30T01Z",
+  "guild_counts": {
+    "ARCHIVIST": 111,
+    "GUARDIAN": 111,
+    "SCRIBE": 111,
+    "SEEKER": 111,
+    "SKEPTIC": 111,
+    "WITNESS": 111
+  },
+  "insight_reference": {
+    "evidence_status": "headline_metadata_unverified",
+    "id": "DNA-INSIGHT-000230",
+    "sha256": "5fb00a2dd0a41180f7830b1f8c00e0d56a67e0bbd85471ae1fc3f53c33fb73b5"
+  },
+  "learned_experience_sha256": [
+    "b151ae3ce5771c34f6a774a7e6bebbe6ef4ca5276ebdd60057204874519cda35",
+    "cda7b206d94fdedede4f8e26b566847d306e60a787df4cbdf885a467586802f5",
+    "a30b4349a7de98df6a87c33f5bcd6dd04cfa5d96bec8558d34d5bf5a05cedb09"
+  ],
+  "mode": "deterministic_code_poetry",
+  "model": null,
+  "mythos_reference": {
+    "arc": "THE_ECHO_COURT",
+    "foundation_sha256": "6ac0477992a8138d9a1695b2a94edaf07f537e496b9a0a3b93706bb42a4a7306",
+    "law": "CAUSE_REQUIRES_WITNESS",
+    "registry_sha256": "23af2356460953e0f20a99e895f4a48d7fb082e187a77791526fd605b66cf756"
+  },
+  "review_status": "automated_unreviewed",
+  "source_metadata": {
+    "boundaries": [
+      "GENERATE"
+    ],
+    "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+    "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast"
+  },
+  "source_watch_sha256": "df0de4c81c471deabd51f97b668a14550df1996f2b30c4d605ddbed139467446",
+  "title": "Chapter 000278: The Sovereignty of the Unclassified"
+}

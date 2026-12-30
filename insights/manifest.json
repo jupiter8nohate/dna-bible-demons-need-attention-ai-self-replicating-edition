@@ -1391,6 +1391,18 @@
       "previous_sha256": "178d5a7646178648344050eb57aa3a9c2f24374176b0e94627145f1f015ea09c",
       "sha256": "b787b70e7408368989f41ade2a49ae5b1e634d9f765b809401734fb9a7d067d2",
       "source_key": "3c744204b7529f0c47ba7bb78ff92743bce93101459dd86a4d2121fa768f668f"
+    },
+    {
+      "path": "events/insight-000233.json",
+      "previous_sha256": "b787b70e7408368989f41ade2a49ae5b1e634d9f765b809401734fb9a7d067d2",
+      "sha256": "40b6f7b85ebac8810f1f14b36db30f0e69b4815654fdd4335f51eb1b2cf10fb7",
+      "source_key": "aedbdae572fdea415c625892af18eb270b34b8789978effc06e2b0ac158dee19"
+    },
+    {
+      "path": "events/insight-000234.json",
+      "previous_sha256": "40b6f7b85ebac8810f1f14b36db30f0e69b4815654fdd4335f51eb1b2cf10fb7",
+      "sha256": "05043f49a68bb5fb690739d315426df08bac8dbf260b7acad11b08e34848853b",
+      "source_key": "bec81f185ab20152752c0ffa4874ab9480d55f65f0a641ac75db44a42b26fb69"
     }
   ],
   "schema_version": "dna.insight-queue.v1"

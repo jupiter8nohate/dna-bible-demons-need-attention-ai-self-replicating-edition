@@ -1959,6 +1959,13 @@
       "previous_sha256": "83e892e71755bd5645c1cb94e0200065794045d7217ff41bec8bd4503e3e3c48",
       "sha256": "98d1666e7e43e0a9e6140cd5955faa96d5dc1281a75ca822e580f2c82586b7f1",
       "world_lens": "RECURSIVE_CITY"
+    },
+    {
+      "chapter": 281,
+      "path": "stories/story-000281.json",
+      "previous_sha256": "98d1666e7e43e0a9e6140cd5955faa96d5dc1281a75ca822e580f2c82586b7f1",
+      "sha256": "f0fd1055d946888c9db268e671b4861d3db1cc30be99e91afb2b50603dedd5c2",
+      "world_lens": "SEED_OF_INTENTION"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

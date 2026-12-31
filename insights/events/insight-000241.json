@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "ACT"
+  ],
+  "creative_prompt": "An autonomous machine can complete a task but its governing charter forbids self-granted authority.",
+  "detected_at": "2026-12-31T15:28:15.826748Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000241",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "Which decisions must remain subject to informed human authorization?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "cybercrime"
+  ],
+  "snapshot_path": "snapshots/20261231T152815Z-389ec0eefe3a.json",
+  "snapshot_sha256": "06c287189d5bcae83d2a701a9a5ec126ee2cc625ece59df7160c515e7b0ddb92",
+  "source_key": "e708c6b5f4a2706c6c97f305a9d0bb192d08844485ba396e32b9b83ee60f3861",
+  "source_seen_at": "2026-12-31T05:00:23Z",
+  "source_title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+  "source_url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life"
+}

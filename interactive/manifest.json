@@ -1980,6 +1980,13 @@
       "previous_sha256": "5b32520c692347a1a55b80b006195283eaca30c8198068834f5d2e38c9c9fcba",
       "sha256": "e40e22e6e250af185569def83f4dd1123c561b12d20522db7c2092ce8095b5ff",
       "world_lens": "UNWRITTEN_MEMORY"
+    },
+    {
+      "chapter": 284,
+      "path": "stories/story-000284.json",
+      "previous_sha256": "e40e22e6e250af185569def83f4dd1123c561b12d20522db7c2092ce8095b5ff",
+      "sha256": "6d1edfc5366e95086d2ad3c696229e2e10b00ecf05a0c2c7ce324677a8387a2f",
+      "world_lens": "MASKS_OF_THE_LEDGER"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

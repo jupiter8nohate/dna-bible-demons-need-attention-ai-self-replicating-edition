@@ -2287,6 +2287,14 @@
       "path": "worlds/realm-000286.json",
       "previous_sha256": "5399956b9ffba3f156685e7e3bb103f55aa7c19d79a3dd0b9b1834cc58ab770b",
       "sha256": "bb88c42f9b73dd4fe290a89fa1016b88bc758164a2db545d4a910190bb7c20d4"
+    },
+    {
+      "chapter": 287,
+      "chapter_sha256": "f3b4a36260127668ecd5c07046a7a580293f2d5a6ef7a7cb07031eb76775d70c",
+      "lens_id": "SENSORY_ECHO",
+      "path": "worlds/realm-000287.json",
+      "previous_sha256": "bb88c42f9b73dd4fe290a89fa1016b88bc758164a2db545d4a910190bb7c20d4",
+      "sha256": "24f37c7749c4ebca0173beed8b4b4ccf873fd6d9e5ec26912b95485ec2f094e3"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

@@ -1,0 +1,29 @@
+{
+  "boundary_ids": [
+    "GENERATE"
+  ],
+  "creative_prompt": "Two synthetic witnesses narrate incompatible histories; the archive preserves their sources.",
+  "detected_at": "2027-01-01T20:04:24.840158Z",
+  "evidence_status": "headline_metadata_unverified",
+  "id": "DNA-INSIGHT-000244",
+  "priority_score": 58,
+  "priority_score_meaning": "editorial relevance only; not accuracy, probability or truth",
+  "question": "How can a society preserve the distinction between simulation and testimony?",
+  "review": {
+    "archivist": "Preserve event JSON, snapshot digest and later chapter linkage.",
+    "guardian": "Human-authored D.N.A. canon is read-only; real people are not to be profiled or declared guilty.",
+    "review_kind": "deterministic_policy_packet_not_independent_model_review",
+    "scribe": "Write original fiction inspired by the question, not a rewritten news article.",
+    "skeptic": "Headline may be incomplete, misleading, duplicated or incorrectly classified. Seek primary sources before factual assertions.",
+    "witness": "Publisher URL and time-stamped Watch metadata recorded; original reporting not independently verified."
+  },
+  "sector_ids": [
+    "general"
+  ],
+  "snapshot_path": "snapshots/20270101T200424Z-04181a99923f.json",
+  "snapshot_sha256": "610ca21899decc9871147dc15d93c5c409ae318c5281006a06f64dc0394f509b",
+  "source_key": "cf1b098d41075c2dbee8d8c70d0748438ed83ff5ca096dfc91f11a6e786da8ba",
+  "source_seen_at": "2027-01-01T14:00:22Z",
+  "source_title": "Black Box: The Chatbots | The Line | Episode 5",
+  "source_url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5"
+}

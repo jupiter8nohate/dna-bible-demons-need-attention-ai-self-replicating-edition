@@ -2271,6 +2271,14 @@
       "path": "worlds/realm-000284.json",
       "previous_sha256": "6e8570fd022e8e156cc3bb0f3d4f6131bd0951082f30b5b2cf032a79efd39dc3",
       "sha256": "57e059c2bc8859d13dd2249cf1a9aa85eabd6734284f5f551d87376a8c1f68a7"
+    },
+    {
+      "chapter": 285,
+      "chapter_sha256": "9d8b3e0f1ef2e05494e7f00e384f3e3bc391d1d70eef12782ddc0cbc9fc93a07",
+      "lens_id": "GAME_OF_REFUSAL",
+      "path": "worlds/realm-000285.json",
+      "previous_sha256": "57e059c2bc8859d13dd2249cf1a9aa85eabd6734284f5f551d87376a8c1f68a7",
+      "sha256": "5399956b9ffba3f156685e7e3bb103f55aa7c19d79a3dd0b9b1834cc58ab770b"
     }
   ],
   "schema_version": "dna.reality-engine.v1"

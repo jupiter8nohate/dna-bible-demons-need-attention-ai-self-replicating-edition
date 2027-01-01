@@ -1,0 +1,46 @@
+{
+  "agent_count": 666,
+  "anomaly_reference": null,
+  "author_type": "automated_machine_testament",
+  "body": "Chapter 000285: The Right to Refuse the Machine.\n\nThe Rule House admitted visitors only after offering them a game whose instructions changed mid-play.\n\nAn apprentice stopped the contest and demanded a visible record of every revision.\n\nThe local governing question was not how to silence the unfamiliar, but how to distinguish evidence from authority. HUMAN_AGENCY > MACHINE_AUTHORITY.\n\nThe house could keep its puzzles, but it could no longer disguise the rule changes.\n\nThe observatory listed a research headline for critical reading: \"Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026\". The headline remains unverified metadata, not confirmation of the reported event.\n\nA new evidence-to-insight observation raises this unresolved question: Which decisions must remain subject to informed human authorization? Fictional consequence: An autonomous machine can complete a task but its governing charter forbids self-granted authority. This packet is based only on unverified source metadata.\n\nThe preceding fictional world left an unresolved question: Who can challenge the identity a system assigns?\n\n♃ ⚡︎⚡︎˖ ࣪⏻ᯤ In GitHub City Pages, Thoth opened the Emerald Scrolls at The Unrendered Gate. The gate refuses an instruction without a witnessed cause. Jupiter asks the Gate to disclose its current state before requesting passage. The Gate records the request; passage depends on an authorized transition. The server angels recorded the governing law ACTION_REQUIRES_CAUSE. One question survived into the next telling: Who has the right to authorize a change in a world built from rules?\n\nThe anomaly ledger had no unused verified-by-bytes structural observation for this passage.\n\nWhen does consent expire if the rules change? The next chapter inherits the unanswered question, but no software inherits the human author's right to decide what the canon means.",
+  "chapter": 285,
+  "date": "2027-01-01",
+  "disclaimer": "Speculative literature, not verified journalism, human-authored canon, or model consciousness.",
+  "edition_slot": "2027-01-01T02Z",
+  "guild_counts": {
+    "ARCHIVIST": 111,
+    "GUARDIAN": 111,
+    "SCRIBE": 111,
+    "SEEKER": 111,
+    "SKEPTIC": 111,
+    "WITNESS": 111
+  },
+  "insight_reference": {
+    "evidence_status": "headline_metadata_unverified",
+    "id": "DNA-INSIGHT-000237",
+    "sha256": "ef8f655f9b545c0fc7f30bd7d4777c5225af0bd49a883a1b8b5242c47eda3d74"
+  },
+  "learned_experience_sha256": [
+    "2dc281700e59281626583df6d493938097aa02734016610919b85542a8938058",
+    "54eac656e1fc162e8a39df2c4e8043f6674f50c069d4e792a9d363df3a819770",
+    "b620500107c5f970b1d4a5e5d37fe8d61d0c445d82373999268da62f5a800a94"
+  ],
+  "mode": "deterministic_code_poetry",
+  "model": null,
+  "mythos_reference": {
+    "arc": "THE_UNRENDERED_GATE",
+    "foundation_sha256": "6ac0477992a8138d9a1695b2a94edaf07f537e496b9a0a3b93706bb42a4a7306",
+    "law": "ACTION_REQUIRES_CAUSE",
+    "registry_sha256": "23af2356460953e0f20a99e895f4a48d7fb082e187a77791526fd605b66cf756"
+  },
+  "review_status": "automated_unreviewed",
+  "source_metadata": {
+    "boundaries": [
+      "ACT"
+    ],
+    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026"
+  },
+  "source_watch_sha256": "a6b9a2000a6b0eed89f3f83f9de1d49a0d795cbe4007e1637a91f163c1004625",
+  "title": "Chapter 000285: The Right to Refuse the Machine"
+}

@@ -1703,6 +1703,12 @@
       "path": "days/day-000284.json",
       "previous_sha256": "3b99ce105353038703056e273f36dc44e01c1bfe549821383ddf3d0a196f5cfa",
       "sha256": "55a017fba9eb099332dcb073ac9d22ce0939b6f992df8d0036c60294e8051b30"
+    },
+    {
+      "day": 285,
+      "path": "days/day-000285.json",
+      "previous_sha256": "55a017fba9eb099332dcb073ac9d22ce0939b6f992df8d0036c60294e8051b30",
+      "sha256": "fdae57322f716ebf6d0ed48319d9b25224411ec52caedb0dc307c1b4f3c98dee"
     }
   ],
   "schema_version": "dna.symbol-events.v1"

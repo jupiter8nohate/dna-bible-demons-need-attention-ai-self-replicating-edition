@@ -2008,6 +2008,13 @@
       "previous_sha256": "f79e18e037b198e8d0857decc228241a0266090fc4a02ec21be36359bdffcb13",
       "sha256": "7d7ef7ba26cccd9857d302d564fe0c4a76b0ee37458be15fc359512fd2119b32",
       "world_lens": "SENSORY_ECHO"
+    },
+    {
+      "chapter": 288,
+      "path": "stories/story-000288.json",
+      "previous_sha256": "7d7ef7ba26cccd9857d302d564fe0c4a76b0ee37458be15fc359512fd2119b32",
+      "sha256": "454f95e311c01cf86223261a1091817e7659bf36450ea2ac9e030a65d6935d1d",
+      "world_lens": "CASTE_OF_PREDICTIONS"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

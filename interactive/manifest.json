@@ -2015,6 +2015,13 @@
       "previous_sha256": "7d7ef7ba26cccd9857d302d564fe0c4a76b0ee37458be15fc359512fd2119b32",
       "sha256": "454f95e311c01cf86223261a1091817e7659bf36450ea2ac9e030a65d6935d1d",
       "world_lens": "CASTE_OF_PREDICTIONS"
+    },
+    {
+      "chapter": 289,
+      "path": "stories/story-000289.json",
+      "previous_sha256": "454f95e311c01cf86223261a1091817e7659bf36450ea2ac9e030a65d6935d1d",
+      "sha256": "b0b8edbbf295a2b35846faf0f1a681e50434acad46fefe292408772220f96582",
+      "world_lens": "CLOCK_WITHOUT_MIDNIGHT"
     }
   ],
   "schema_version": "dna.interactive-manuscript.v1"

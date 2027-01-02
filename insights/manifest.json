@@ -1463,6 +1463,24 @@
       "previous_sha256": "87fe9116c0eb5f82468c437592e2aacc5dfe08c927c448aeb9e2d2a58c39a6df",
       "sha256": "44468ff358008c787de8b475bca99cbd52203010e6e4d82b44e6f672b8a6565a",
       "source_key": "cf1b098d41075c2dbee8d8c70d0748438ed83ff5ca096dfc91f11a6e786da8ba"
+    },
+    {
+      "path": "events/insight-000245.json",
+      "previous_sha256": "44468ff358008c787de8b475bca99cbd52203010e6e4d82b44e6f672b8a6565a",
+      "sha256": "612d0166d387e4cd71425c595f3e6e3b8b183512b05048ee291b0761f6687302",
+      "source_key": "bd7a6bdde5f69b57bfae2e3ca291bd9c27ea7823dd4af8a01bcf9a68b80b0630"
+    },
+    {
+      "path": "events/insight-000246.json",
+      "previous_sha256": "612d0166d387e4cd71425c595f3e6e3b8b183512b05048ee291b0761f6687302",
+      "sha256": "f4dd09b41833a2262aac778194dfdc9fcfcff3f62ceaf1155a82a7465e9c12f1",
+      "source_key": "027d44741e510fdba3cbee8c08925b41bdc04922dfb6b0b009e843e67a9cb2ef"
+    },
+    {
+      "path": "events/insight-000247.json",
+      "previous_sha256": "f4dd09b41833a2262aac778194dfdc9fcfcff3f62ceaf1155a82a7465e9c12f1",
+      "sha256": "bd069e0d4231846c0bd42a3ec6658d823d22bef93661a35ef883d4fe2f2c0718",
+      "source_key": "76892fb3eb6a0cf49c195c75fb3bb40dd86df30f76666447dd2ac6e19ed93d40"
     }
   ],
   "schema_version": "dna.insight-queue.v1"
